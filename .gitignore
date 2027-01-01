@@ -1,0 +1,17 @@
+
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# macOS debugging files
+*.dSYM/
+
+# Compiled C programs
+*.o
+*.out
+*.exe
+
+# Executable files
+a.out
